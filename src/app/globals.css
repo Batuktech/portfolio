@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #030303;
+  --foreground: #e8ffe8;
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Inter,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono:
+    ui-monospace, "SFMono-Regular", "JetBrains Mono", "Fira Code", Menlo,
+    Consolas, monospace;
+}
+
+@layer base {
+  * {
+    @apply border-white/10;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Lenis manages scrolling; let it own the timing for the smooth path. */
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  body {
+    @apply bg-void text-sage-100 antialiased;
+    background-image:
+      radial-gradient(60% 50% at 50% -10%, rgba(0, 255, 64, 0.08), transparent 60%),
+      radial-gradient(40% 40% at 90% 10%, rgba(19, 136, 8, 0.06), transparent 60%);
+    background-attachment: fixed;
+    font-feature-settings: "ss01", "cv01";
+  }
+
+  ::selection {
+    background: rgba(0, 255, 64, 0.25);
+    color: #ffffff;
+  }
+
+  /* Neon-themed scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #050505;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(0, 255, 64, 0.25);
+    border-radius: 999px;
+    border: 2px solid #050505;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 255, 64, 0.45);
+  }
+}
+
+@layer utilities {
+  /* Subtle film grain overlay applied to the page shell. */
+  .noise-overlay::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.04;
+    background-image: theme("backgroundImage.noise");
+    mix-blend-mode: screen;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
