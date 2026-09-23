@@ -31,7 +31,7 @@ export default function Navbar() {
         <Link
           href="#top"
           className="group flex items-center gap-2.5"
-          aria-label="Batuukka — home"
+          aria-label="Batzorig Batuukka — Mongolian full-stack developer, home"
         >
           <span className="relative flex h-8 w-8 items-center justify-center rounded-lg border border-core-bright/40 bg-core-bright/10 font-mono text-sm font-bold text-neon-soft shadow-glow">
             B

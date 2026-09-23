@@ -27,7 +27,8 @@ export default function Footer() {
         </nav>
 
         <p className="font-mono text-xs text-sage-200/40">
-          Built by {site.name} — idea → runtime → cloud.
+          Batzorig (Batuukka) — Mongolian full-stack developer · Mongolia →
+          worldwide.
         </p>
       </div>
     </footer>

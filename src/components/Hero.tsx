@@ -80,7 +80,8 @@ export default function Hero() {
           variants={item}
           className="mt-6 text-balance text-4xl font-semibold leading-[1.05] tracking-tight text-white sm:text-6xl md:text-7xl"
         >
-          I build SaaS, AI agents, and cloud systems that move from{" "}
+          Batzorig — Mongolian full-stack developer building SaaS, AI agents,
+          and cloud systems that move from{" "}
           <span className="bg-gradient-to-r from-neon-soft via-core-bright to-core-lime bg-clip-text text-transparent">
             idea to production
           </span>
@@ -91,9 +92,11 @@ export default function Hero() {
           variants={item}
           className="mt-6 max-w-2xl text-balance text-base leading-relaxed text-sage-200/70 sm:text-lg"
         >
-          From CMS platforms and admin dashboards to Discord AI gateways,
-          OpenClaw runtimes, skills/plugins, and Kubernetes deployments — I build
-          full-stack systems that actually ship.
+          I&apos;m Batzorig, known as Batuukka — an experienced Mongolian
+          developer based in Mongolia, working worldwide. From CMS platforms
+          and admin dashboards to Discord AI gateways, OpenClaw runtimes,
+          skills/plugins, and Kubernetes deployments — I build full-stack
+          systems that actually ship.
         </motion.p>
 
         <motion.div
